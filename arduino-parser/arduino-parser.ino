@@ -70,6 +70,7 @@ void loop() {
 
   // debug 
   if (s_status  == sentence_status::completed) {
+    
     Serial.write(sentence_characters, sentence_length);
 
     // reset the sentence 
