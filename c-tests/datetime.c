@@ -14,7 +14,7 @@ void assign_time_date() {
     t.tm_mday = 16;
     t.tm_mon = 8; // september
     t.tm_year = 1973 - 1900;
-    t.tm_wday = 0; // sunday day of the week
+    t.tm_wday = 0; // sunday - day of the week
     t.tm_isdst = 0; // no daylight saving
 
     printf("%i ", t.tm_wday); printf("%i ", t.tm_mon);
